@@ -1,0 +1,14 @@
+speechrecognition==3.10.0
+pyttsx3==2.90
+pyautogui==0.9.54
+psutil==5.9.8
+requests==2.32.3
+openai==1.30.0
+httpx==0.27.0
+ddgs==5.3.0
+beautifulsoup4==4.12.3
+pywhatkit==5.4
+pyaudio==0.2.14
+comtypes==1.4.4
+pywin32==306
+colorama==0.4.6
